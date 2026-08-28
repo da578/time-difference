@@ -1,0 +1,41 @@
+# Doxyfile - Strict C Configuration
+PROJECT_NAME           = "Time Difference Calculator"
+PROJECT_NUMBER         = "1.0.0"
+OUTPUT_DIRECTORY       = "build/docs"
+CREATE_SUBDIRS         = NO
+OUTPUT_LANGUAGE        = English
+
+# Input Settings
+INPUT                  = include src
+RECURSIVE              = YES
+FILE_PATTERNS          = *.h *.c
+EXCLUDE_PATTERNS       = */tests/* */vendor/* */build/*
+
+# C-Specific Optimisations
+OPTIMIZE_OUTPUT_FOR_C  = YES
+TYPEDEF_HIDES_STRUCT   = YES
+EXTRACT_ALL            = NO
+EXTRACT_PRIVATE        = NO
+EXTRACT_STATIC         = YES
+HIDE_UNDOC_MEMBERS     = YES
+HIDE_UNDOC_CLASSES     = YES
+
+# Warning & Strict Linting Enforcement
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
+WARN_NO_PARAMDOC       = YES
+WARN_AS_ERROR          = YES
+WARN_FORMAT            = "$file:$line: $text"
+
+# Formatting & Markdown
+MARKDOWN_SUPPORT       = YES
+AUTOLINK_SUPPORT       = YES
+TAB_SIZE               = 4
+
+# Output Formats
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+HTML_FILE_EXTENSION    = .html
+GENERATE_LATEX         = NO
+GENERATE_XML           = NO

@@ -1,0 +1,112 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+bin/
+lib/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+CMakeDoxyfile.in
+CMakeDoxygenDefaults.cmake
+
+# Compiled Object files
+*.o
+*.obj
+*.lo
+*.slo
+*.ko
+*.a
+*.la
+*.lai
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Ninja build system
+.ninja_deps
+.ninja_log
+build.ninja
+rules.ninja
+
+# Dependency & compile commands
+compile_commands.json
+CMakeCache.txt
+CMakeFiles/
+_deps/
+
+# Doxygen documentation output
+docs/
+build/docs/
+html/
+latex/
+xml/
+
+# Clangd / LSP caches
+.cache/
+.clangd/cache/
+.cache/clangd/
+*.cache
+
+# IDE and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.filters
+*.vcxproj.user
+.project
+.c9/
+*.launch
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.backup
+*.orig
+
+# Test / Coverage
+*.gcda
+*.gcno
+*.gcov
+*.lcov
+coverage.info
+coverage/
+lcov.info
+
+# Misc
+*.stackdump
+core
+core.*
