@@ -31,4 +31,3 @@ cmake --build build --target docs
 # Open HTML documentation
 start build\docs\html\index.html
 ```
-```
